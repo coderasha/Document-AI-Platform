@@ -1,0 +1,11 @@
+pymupdf
+pillow
+numpy
+pandas
+langchain
+langgraph
+paddleocr
+paddlepaddle
+opencv-python
+python-dotenv
+rapidfuzz
